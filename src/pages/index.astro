@@ -1,7 +1,7 @@
 ---
 import LanguagePicker from '../components/LanguagePicker.astro';
 import ThemeToggle from '../components/ThemeToggle.astro';
-import { featuredProjectsES } from '../data/projects';
+import { featuredProjectsES, moreProjectsES } from '../data/projects';
 ---
 <!DOCTYPE html>
 <html lang="es" data-theme="dark">
@@ -885,7 +885,7 @@ import { featuredProjectsES } from '../data/projects';
 
 		<!-- Stats Bar / Verifiable Data -->
 		<div class="stats-bar animate-on-scroll">
-			<div class="stat-item">12 proyectos seleccionados</div>
+			<div class="stat-item">{featuredProjectsES.length + moreProjectsES.length} proyectos seleccionados</div>
 			<div class="stat-item">Stack: TypeScript · React · Node.js · Shopify · Python</div>
 			<div class="stat-item">Arquitectura limpia &amp; entrega continua</div>
 			<div class="stat-item">Especialidad: SaaS, E-Commerce y Automatización</div>
@@ -1095,7 +1095,7 @@ import { featuredProjectsES } from '../data/projects';
 			<h2>Trabajemos Juntos</h2>
 			<div class="contact-container">
 				<div class="contact-form">
-					<form action="#" method="POST" onsubmit="event.preventDefault(); alert('Para propósitos de demostración. Por favor usa el enlace de correo directo para contactarme.');">
+					<form data-contact-form>
 						<div class="form-group">
 							<label for="name">Nombre</label>
 							<input type="text" id="name" class="form-control" placeholder="Tu nombre" required>
@@ -1108,7 +1108,8 @@ import { featuredProjectsES } from '../data/projects';
 							<label for="message">Mensaje</label>
 							<textarea id="message" class="form-control" placeholder="Cuéntame de tu proyecto..." required></textarea>
 						</div>
-						<button type="submit" class="btn btn-primary btn-submit">Enviar mensaje</button>
+						<button type="submit" class="btn btn-primary btn-submit">Preparar correo</button>
+						<p>Se abrirá tu aplicación de correo para revisar y enviar el mensaje.</p>
 					</form>
 				</div>
 				<div class="contact-info">
@@ -1140,6 +1141,16 @@ import { featuredProjectsES } from '../data/projects';
 	</div>
 
 	<script>
+		const contactForm = document.querySelector('[data-contact-form]');
+		contactForm?.addEventListener('submit', (event) => {
+			event.preventDefault();
+			const name = contactForm.querySelector('#name').value.trim();
+			const email = contactForm.querySelector('#email').value.trim();
+			const message = contactForm.querySelector('#message').value.trim();
+			const subject = encodeURIComponent(`Consulta desde webcarlos.dev — ${name}`);
+			const body = encodeURIComponent(`Nombre: ${name}\nCorreo: ${email}\n\n${message}`);
+			window.location.href = `mailto:cm7887575@gmail.com?subject=${subject}&body=${body}`;
+		});
 		const observer = new IntersectionObserver((entries) => {
 			entries.forEach(entry => {
 				if (entry.isIntersecting) {

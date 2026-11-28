@@ -74,6 +74,7 @@ export const projectsES: Project[] = [
     repoUrl: 'https://github.com/carlos2024r3223rw/gestion-documental-dms',
     isFeatured: true,
     isPersonal: true,
+    isHidden: true,
     sandboxInfo: {
       title: 'Nota de demostración:',
       content: 'Demo no disponible actualmente: la URL de Railway devuelve 404. El README indica que usuarios autenticados pueden acceder a los documentos del demo; no se presenta como confidencialidad por documento ni como plataforma de producción para datos sensibles.'
@@ -115,7 +116,7 @@ export const projectsES: Project[] = [
     ]
   },
 
-  // 4. TableFlow (Destacado #4)
+  // 4. TableFlow (Proyecto adicional)
   {
     slug: 'visual-menu',
     title: 'TableFlow',
@@ -126,7 +127,7 @@ export const projectsES: Project[] = [
     solution: 'Aplicación nativa Android con menú filtrable, preferencias de idioma y moneda, llamadas al mesero, control de disponibilidad, precios, analítica y solicitudes por mesa.',
     stackDetail: 'Kotlin, Jetpack Compose, Material 3, Room Database, Kotlin Coroutines y arquitectura MVVM.',
     repoUrl: 'https://github.com/carlos2024r3223rw/menu-visual-app',
-    isFeatured: true,
+    isFeatured: false,
     isPersonal: true,
     sandboxInfo: {
       title: 'Nota del prototipo:',
@@ -281,7 +282,7 @@ export const projectsES: Project[] = [
     solution: 'Storefront en Shopify con lógica de variantes dinámicas (grano/molienda), fichas técnicas de origen por finca, estética oscura y pasarela Bogus Gateway para compras de prueba.',
     stackDetail: 'Shopify, Liquid, JavaScript, Shopify CLI, Bogus Gateway.',
     demoUrl: 'https://volcan-roasters.myshopify.com',
-    isFeatured: false,
+    isFeatured: true,
     isPersonal: false,
     sandboxInfo: {
       title: 'Contraseña de tienda de pruebas / sandbox:',
@@ -444,6 +445,7 @@ export const projectsEN: Project[] = [
     repoUrl: 'https://github.com/carlos2024r3223rw/gestion-documental-dms',
     isFeatured: true,
     isPersonal: true,
+    isHidden: true,
     sandboxInfo: {
       title: 'Demo note:',
       content: 'Demo currently unavailable: the Railway URL returns 404. The README states that authenticated users can access demo documents; this is not presented as document-level confidentiality or a production platform for sensitive data.'
@@ -485,7 +487,7 @@ export const projectsEN: Project[] = [
     ]
   },
 
-  // 4. TableFlow (Featured #4)
+  // 4. TableFlow (Additional project)
   {
     slug: 'visual-menu',
     title: 'TableFlow',
@@ -496,7 +498,7 @@ export const projectsEN: Project[] = [
     solution: 'Native Android application with a filterable menu, language and currency preferences, waiter requests, availability controls, price management, analytics and table-service requests.',
     stackDetail: 'Kotlin, Jetpack Compose, Material 3, Room Database, Kotlin Coroutines and MVVM architecture.',
     repoUrl: 'https://github.com/carlos2024r3223rw/menu-visual-app',
-    isFeatured: true,
+    isFeatured: false,
     isPersonal: true,
     sandboxInfo: {
       title: 'Prototype note:',
@@ -651,7 +653,7 @@ export const projectsEN: Project[] = [
     solution: 'Custom Shopify storefront with dynamic variant selectors (whole bean/grind types), origin tasting note cards, dark aesthetic, and Bogus Gateway test checkout.',
     stackDetail: 'Shopify, Liquid, JavaScript, Shopify CLI, Bogus Gateway.',
     demoUrl: 'https://volcan-roasters.myshopify.com',
-    isFeatured: false,
+    isFeatured: true,
     isPersonal: false,
     sandboxInfo: {
       title: 'Test store password / sandbox:',
