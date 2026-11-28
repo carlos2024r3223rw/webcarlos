@@ -10,7 +10,7 @@ Este documento recopila todos los elementos pendientes de verificación manual, 
 - **Roccia**: Asistente de escritorio para Windows con ejecución local (WebSocket, SQLite y Gemini API). No dispone de demo web interactiva; no muestra botón Demo.
 - **PharmaPro**: Sistema POS farmacéutico con arquitectura transaccional. No dispone de demo pública en vivo; únicamente se enlaza su repositorio en GitHub.
 - **Back-in-Stock Alerts**: Microservicio de backend con idempotencia y webhooks. Al ser un servicio de infraestructura sin interfaz pública para usuarios finales, no muestra botón Demo.
-- **QA Playwright Suite**: Suite de pruebas automatizadas E2E. Al ser un proyecto de aseguramiento de calidad y ejecución en CI, solo se enlaza su repositorio en GitHub.
+- **QA Playwright Suite**: Suite de pruebas automatizadas E2E. La captura real ya está integrada; el README documenta capturas y trazas como evidencia cuando falla una prueba.
 - **Document Management DMS**: ⚠️ La demo de Railway devuelve `404 Not Found`; por eso no se muestra botón Demo. El README incluye capturas reales y aclara que el acceso autenticado del demo no ofrece confidencialidad por documento.
 
 ---
@@ -18,7 +18,6 @@ Este documento recopila todos los elementos pendientes de verificación manual, 
 ## 2. Capturas de Pantalla por Tomar
 Actualmente todos los proyectos utilizan **tarjetas tipográficas vectoriales limpias** en formato SVG (`public/images/projects/*.svg`), habiendo eliminado todas las métricas falsas ("99.8%", "100 ms"):
 - **PharmaPro**: Tomar capturas reales de la interfaz del punto de venta (POS), semáforo de vencimientos a 90 días y arqueo ciego de caja para colocarlas en `public/images/projects/pharmapro.png`. (El repositorio local en el Escritorio no contenía archivos de imagen).
-- **QA Playwright Suite**: Tomar captura real de los reportes HTML de Playwright con trazas de ejecución y gráficos de pruebas pasando para `public/images/projects/qa-playwright-suite.png`.
 - **LeadOps AI**: Tomar captura real del inbox administrativo mostrando la sugerencia de respuesta generada por Gemini.
 - **Roccia**: Tomar captura de pantalla del asistente en ejecución en Windows junto al avatar 3D VRM.
 - **TallerFácil**: Tomar capturas de la aplicación Android en emulador o dispositivo físico mostrando el listado de órdenes y el PDF generado.
