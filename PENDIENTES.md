@@ -11,7 +11,7 @@ Este documento recopila todos los elementos pendientes de verificación manual, 
 - **PharmaPro**: Sistema POS farmacéutico con arquitectura transaccional. No dispone de demo pública en vivo; únicamente se enlaza su repositorio en GitHub.
 - **Back-in-Stock Alerts**: Microservicio de backend con idempotencia y webhooks. Al ser un servicio de infraestructura sin interfaz pública para usuarios finales, no muestra botón Demo.
 - **QA Playwright Suite**: Suite de pruebas automatizadas E2E. La captura real ya está integrada; el README documenta capturas y trazas como evidencia cuando falla una prueba.
-- **Document Management DMS**: ⚠️ La demo de Railway devuelve `404 Not Found`; por eso no se muestra botón Demo. El README incluye capturas reales y aclara que el acceso autenticado del demo no ofrece confidencialidad por documento.
+- **Document Management DMS**: La URL de Railway abre `/login` y está enlazada como Demo. Se verificó el acceso con las cuentas públicas de demostración Admin y User; ambas se muestran en la card. Si se configura un dominio propio, actualizar el enlace. Usar solo documentos de prueba: el acceso autenticado no ofrece confidencialidad por documento.
 
 ---
 

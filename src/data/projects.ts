@@ -71,13 +71,13 @@ export const projectsES: Project[] = [
     problem: 'Equipos que necesitan centralizar documentos, controlar versiones y seguir revisiones sin depender de archivos dispersos o procesos manuales.',
     solution: 'Aplicación Laravel con carga de documentos, versionado, estados draft/pending/approved/rejected, roles de revisión y registro de actividad.',
     stackDetail: 'PHP 8.3, Laravel 13, Eloquent, Blade, Tailwind CSS, Alpine.js, Vite, SQLite y Railway.',
+    demoUrl: 'https://gestion-documental-dms-production.up.railway.app/login',
     repoUrl: 'https://github.com/carlos2024r3223rw/gestion-documental-dms',
     isFeatured: true,
     isPersonal: true,
-    isHidden: true,
     sandboxInfo: {
-      title: 'Nota de demostración:',
-      content: 'Demo no disponible actualmente: la URL de Railway devuelve 404. El README indica que usuarios autenticados pueden acceder a los documentos del demo; no se presenta como confidencialidad por documento ni como plataforma de producción para datos sensibles.'
+      title: 'Acceso de demostración:',
+      content: 'Administrador: jefe@admin.com · Contraseña: password123 | Usuario: user@admin.com · Contraseña: password123. Usa solo documentos de prueba: los usuarios autenticados pueden acceder a los documentos del demo.'
     },
     image: '/images/projects/dms1.png',
     gallery: [
@@ -442,13 +442,13 @@ export const projectsEN: Project[] = [
     problem: 'Teams need a central place to manage documents, track versions and follow review workflows instead of relying on scattered files and manual processes.',
     solution: 'Laravel application with document uploads, version history, draft/pending/approved/rejected states, reviewer roles and activity tracking.',
     stackDetail: 'PHP 8.3, Laravel 13, Eloquent, Blade, Tailwind CSS, Alpine.js, Vite, SQLite and Railway.',
+    demoUrl: 'https://gestion-documental-dms-production.up.railway.app/login',
     repoUrl: 'https://github.com/carlos2024r3223rw/gestion-documental-dms',
     isFeatured: true,
     isPersonal: true,
-    isHidden: true,
     sandboxInfo: {
-      title: 'Demo note:',
-      content: 'Demo currently unavailable: the Railway URL returns 404. The README states that authenticated users can access demo documents; this is not presented as document-level confidentiality or a production platform for sensitive data.'
+      title: 'Demo access:',
+      content: 'Admin: jefe@admin.com · Password: password123 | User: user@admin.com · Password: password123. Use sample documents only: authenticated users can access demo documents.'
     },
     image: '/images/projects/dms1.png',
     gallery: [
