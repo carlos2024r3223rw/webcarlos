@@ -1,0 +1,190 @@
+---
+const { lang = 'es' } = Astro.props;
+const isEnglish = lang === 'en';
+
+const credentials = [
+  {
+    title: 'Introduction to Cybersecurity',
+    issued: 'Nov 10, 2024',
+    issuedEs: '10 nov 2024',
+    url: 'https://www.credly.com/earner/earned/badge/8a1c7b40-da69-4247-80f6-4e3faccda5a2',
+  },
+  {
+    title: 'IT Essentials',
+    issued: 'Feb 27, 2026',
+    issuedEs: '27 feb 2026',
+    url: 'https://www.credly.com/earner/earned/badge/e2846310-c2fd-4531-83d4-bdeaa9381740',
+  },
+  {
+    title: 'Computer Hardware Basics',
+    issued: 'Mar 29, 2026',
+    issuedEs: '29 mar 2026',
+    url: 'https://www.credly.com/earner/earned/badge/eff89104-2103-44ea-a749-d156342eb6eb',
+  },
+  {
+    title: 'Introduction to Modern AI',
+    issued: 'Dec 2, 2026',
+    issuedEs: '2 dic 2026',
+    url: 'https://www.credly.com/earner/earned/badge/976c8b33-8100-47b2-96bd-fa2a89db9e9f',
+  },
+];
+
+const englishBadges = [
+  {
+    title: 'English for IT: Advice and Time',
+    url: 'https://www.credly.com/earner/earned/badge/7e392dda-c7d3-4ef6-96d4-30909441b552',
+  },
+  {
+    title: 'English for IT: Needs and Responsibilities',
+    url: 'https://www.credly.com/earner/earned/badge/2f5f5e60-a8b4-46c8-8caf-74d6f8cfd8ba',
+  },
+  {
+    title: 'English for IT: People and Quantities',
+    url: 'https://www.credly.com/earner/earned/badge/ed6d5ebb-46eb-489d-b916-c8ab8d530494',
+  },
+];
+---
+
+<section class="certifications" id={isEnglish ? 'certifications' : 'certificaciones'}>
+  <div class="certifications-heading">
+    <div>
+      <p class="certifications-eyebrow">Cisco · Credly</p>
+      <h2>{isEnglish ? 'Certifications & learning' : 'Certificaciones y formación'}</h2>
+    </div>
+    <a class="credly-profile" href="https://www.credly.com/users/carlos-martinez.6aa9c488" target="_blank" rel="noopener noreferrer">
+      {isEnglish ? 'View Credly profile' : 'Ver perfil de Credly'}
+    </a>
+  </div>
+
+  <div class="credential-grid">
+    {credentials.map((credential) => (
+      <a class="credential-card" href={credential.url} target="_blank" rel="noopener noreferrer">
+        <span class="credential-title">{credential.title}</span>
+        <span class="credential-meta">Cisco · {isEnglish ? credential.issued : credential.issuedEs}</span>
+      </a>
+    ))}
+  </div>
+
+  <div class="english-learning">
+    <div class="english-learning-heading">
+      <h3>{isEnglish ? 'English for IT · Recent badges' : 'English for IT · Insignias recientes'}</h3>
+      <span>{isEnglish ? 'Cisco · Dec 2, 2026' : 'Cisco · 2 dic 2026'}</span>
+    </div>
+    <ul>
+      {englishBadges.map((badge) => (
+        <li><a href={badge.url} target="_blank" rel="noopener noreferrer">{badge.title}</a></li>
+      ))}
+    </ul>
+  </div>
+</section>
+
+<style>
+  .certifications {
+    max-width: 1060px;
+    margin: 0 auto;
+    padding: 4rem 1.5rem;
+  }
+  .certifications-heading {
+    display: flex;
+    align-items: end;
+    justify-content: space-between;
+    gap: 1rem;
+    margin-bottom: 1.5rem;
+  }
+  .certifications-eyebrow {
+    margin: 0 0 0.35rem;
+    color: var(--accent-primary);
+    font-size: 0.82rem;
+    font-weight: 700;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+  }
+  .certifications h2 {
+    margin: 0;
+    font-size: clamp(1.7rem, 3vw, 2.25rem);
+  }
+  .credly-profile {
+    color: var(--accent-primary);
+    font-weight: 600;
+    text-underline-offset: 0.2em;
+    white-space: nowrap;
+  }
+  .credential-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 0.85rem;
+  }
+  .credential-card,
+  .english-learning {
+    min-width: 0;
+    padding: 1.1rem 1.25rem;
+    color: var(--text-main);
+    background: var(--bg-card);
+    border: 1px solid var(--border-color);
+    border-radius: 14px;
+  }
+  .credential-card {
+    display: flex;
+    flex-direction: column;
+    gap: 0.3rem;
+    text-decoration: none;
+    transition: border-color 0.2s ease, transform 0.2s ease;
+  }
+  .credential-card:hover {
+    border-color: var(--accent-primary);
+    transform: translateY(-2px);
+  }
+  .credential-title {
+    font-weight: 650;
+    line-height: 1.4;
+  }
+  .credential-meta,
+  .english-learning-heading span {
+    color: var(--text-muted);
+    font-size: 0.9rem;
+  }
+  .english-learning {
+    margin-top: 0.85rem;
+  }
+  .english-learning-heading {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: baseline;
+    justify-content: space-between;
+    gap: 0.4rem 1rem;
+  }
+  .english-learning h3 {
+    margin: 0;
+    font-size: 1.05rem;
+  }
+  .english-learning ul {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.5rem 1.25rem;
+    margin: 0.75rem 0 0;
+    padding-left: 1.15rem;
+    color: var(--text-muted);
+  }
+  .english-learning li {
+    padding-left: 0.1rem;
+  }
+  .english-learning a {
+    color: var(--text-muted);
+    text-underline-offset: 0.2em;
+  }
+  .english-learning a:hover {
+    color: var(--accent-primary);
+  }
+  @media (max-width: 640px) {
+    .certifications {
+      padding: 3rem 1.25rem;
+    }
+    .certifications-heading {
+      align-items: start;
+      flex-direction: column;
+    }
+    .credential-grid {
+      grid-template-columns: 1fr;
+    }
+  }
+</style>
