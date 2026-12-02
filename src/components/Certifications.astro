@@ -42,7 +42,16 @@ const englishBadges = [
     title: 'English for IT: People and Quantities',
     url: 'https://www.credly.com/badges/ed6d5ebb-46eb-489d-b916-c8ab8d530494',
   },
+  {
+    title: 'English for IT: Describing and Comparing',
+    url: 'https://www.credly.com/badges/ed580180-b6cd-46b3-8267-c5b9bbd25140',
+  },
 ];
+
+const additionalCourse = {
+  title: 'Networking Basics',
+  url: 'https://www.credly.com/badges/66f6f209-3f33-4ccc-81f2-0096ac3245cc',
+};
 ---
 
 <section class="certifications" id={isEnglish ? 'certifications' : 'certificaciones'}>
@@ -67,14 +76,25 @@ const englishBadges = [
 
   <div class="english-learning">
     <div class="english-learning-heading">
-      <h3>{isEnglish ? 'English for IT · Recent badges' : 'English for IT · Insignias recientes'}</h3>
+      <h3>{isEnglish ? 'English for IT · Completed courses' : 'English for IT · Cursos completados'}</h3>
       <span>{isEnglish ? 'Cisco · Dec 2, 2026' : 'Cisco · 2 dic 2026'}</span>
     </div>
+    <p class="english-learning-description">
+      {isEnglish ? 'English courses completed in information technology contexts.' : 'Cursos de inglés completados y aplicados al contexto de informática.'}
+    </p>
     <ul>
       {englishBadges.map((badge) => (
         <li><a href={badge.url} target="_blank" rel="noopener noreferrer">{badge.title}</a></li>
       ))}
     </ul>
+  </div>
+
+  <div class="other-course">
+    <div>
+      <h3>{isEnglish ? 'Completed technical course' : 'Curso técnico completado'}</h3>
+      <p>Cisco · {isEnglish ? 'Dec 2, 2026' : '2 dic 2026'}</p>
+    </div>
+    <a href={additionalCourse.url} target="_blank" rel="noopener noreferrer">{additionalCourse.title}</a>
   </div>
 </section>
 
@@ -157,6 +177,11 @@ const englishBadges = [
     margin: 0;
     font-size: 1.05rem;
   }
+  .english-learning-description {
+    margin: 0.35rem 0 0;
+    color: var(--text-muted);
+    font-size: 0.92rem;
+  }
   .english-learning ul {
     display: flex;
     flex-wrap: wrap;
@@ -173,6 +198,35 @@ const englishBadges = [
     text-underline-offset: 0.2em;
   }
   .english-learning a:hover {
+    color: var(--accent-primary);
+  }
+  .other-course {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+    gap: 0.5rem 1rem;
+    margin-top: 0.85rem;
+    padding: 1rem 1.25rem;
+    background: var(--bg-card);
+    border: 1px solid var(--border-color);
+    border-radius: 14px;
+  }
+  .other-course h3 {
+    margin: 0;
+    font-size: 1rem;
+  }
+  .other-course p {
+    margin: 0.2rem 0 0;
+    color: var(--text-muted);
+    font-size: 0.9rem;
+  }
+  .other-course a {
+    color: var(--text-main);
+    font-weight: 600;
+    text-underline-offset: 0.2em;
+  }
+  .other-course a:hover {
     color: var(--accent-primary);
   }
   @media (max-width: 640px) {
